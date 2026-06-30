@@ -1,0 +1,14 @@
+# Godot 自動產生的快取，不需要上傳
+.godot/
+
+# 匯出的執行檔
+*.exe
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.zip
+
+# Windows 系統檔
+Thumbs.db
+Desktop.ini

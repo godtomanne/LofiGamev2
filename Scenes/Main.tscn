@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bpm50yy07hvir"]
+
+[ext_resource type="Script" uid="uid://bparm05335gjy" path="res://Scripts/RV_Car.gd" id="1_rvcar"]
+[ext_resource type="Texture2D" uid="uid://1m1wffjvvrv4" path="res://Assets/FE92F9B5-55CE-498D-B612-10826EC1C6F6.jpg" id="1_uu6xs"]
+
+[node name="Main" type="Node2D" unique_id=765497970]
+
+[node name="SkyLayer" type="Parallax2D" parent="." unique_id=535468712]
+scroll_scale = Vector2(1, 0)
+repeat_size = Vector2(1152, 0)
+autoscroll = Vector2(-20, 0)
+repeat_times = 2
+
+[node name="Sky" type="TextureRect" parent="SkyLayer" unique_id=716294263]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_uu6xs")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="GroundLayer" type="Parallax2D" parent="." unique_id=646603331]
+scroll_scale = Vector2(1, 0)
+repeat_size = Vector2(256, 0)
+autoscroll = Vector2(-100, 0)
+repeat_times = 6
+
+[node name="Road" type="ColorRect" parent="GroundLayer" unique_id=451209021]
+offset_top = 420.0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.16, 0.16, 0.18, 1)
+
+[node name="Dash" type="ColorRect" parent="GroundLayer" unique_id=2023718598]
+offset_left = 49.0
+offset_top = 531.0
+offset_right = 169.0
+offset_bottom = 546.0
+color = Color(0.9, 0.85, 0.4, 1)
+
+[node name="RV_Car" type="ColorRect" parent="." unique_id=323370536]
+offset_left = 476.0
+offset_top = 300.0
+offset_right = 676.0
+offset_bottom = 420.0
+color = Color(0.75, 0.25, 0.25, 1)
+z_index = 10
+script = ExtResource("1_rvcar")
